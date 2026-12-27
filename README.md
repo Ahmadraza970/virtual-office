@@ -117,4 +117,4 @@ Ahmad Raza — freelance web developer & designer. Built with Muse.
 
 ---
 
-<p align="center"><strong>Made by Ahmad · <a href="https://www.ahmadrazaa.me">ahmadrazaa.me</a></strong></p>
+<p align="center">Made by <strong>Ahmad Raza</strong> — Freelancer at <a href="https://creatyve.tech">Creatyve Digital — Website &amp; SEO</a> · <a href="https://www.ahmadrazaa.me">ahmadrazaa.me</a></p>
